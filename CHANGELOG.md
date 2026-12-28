@@ -10,6 +10,8 @@ This is `CHANGELOG.md`  which the GitHub release notes are taken from.
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-28
+
 ### Edit 
 Upgraded to  2026.53-API108
 
