@@ -1,6 +1,6 @@
 [package]
 name = "opencad-layname-plugin"
-version = "0.2.0"
+version = "0.5.0"
 edition = "2021"
 description = "Layer Names add-on for Open CAD Studio — import/export LMD layer maps, bulk rename layers, create and exchange layer filters."
 license = "GPL-3.0-only"
@@ -12,8 +12,10 @@ repository = "https://github.com/BeeBeeSix/OCS_Plugin_Layname"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-# Same pin as OCS_Plugin_RasterTools: v2026.47 release tag commit (Plugin API 28).
-ocs_plugin_api = { git = "https://github.com/HakanSeven12/OpenCADStudio", rev = "8e5f39f6ee0468a7e29260d57b5390d7d01207e8", features = ["host"] }
+# v2026.53 (Plugin API 108)
+ocs_plugin_api = { git = "https://github.com/HakanSeven12/OpenCADStudio", rev = "ee68090f69da8216cb73d8d25d8a2f1caef09f03", features = ["host"] }
+# plugin.toml: api_version = 108
+
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 

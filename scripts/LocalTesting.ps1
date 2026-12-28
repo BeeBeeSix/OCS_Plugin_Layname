@@ -8,7 +8,7 @@ if ($LASTEXITCODE -ne 0) {
     exit $LASTEXITCODE
 }
 
-$d = "$env:APPDATA\OpenCADStudio\plugins\opencad_layname_plugin"
+$d = "$env:APPDATA\OpenCADStudio\PluginsLocal\opencad_layname_plugin"
 New-Item -ItemType Directory -Path $d -Force | Out-Null
 
 Copy-Item "target\release\opencad_layname_plugin.dll" -Destination $d -Force
