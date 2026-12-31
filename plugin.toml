@@ -1,7 +1,7 @@
 [plugin]
 id = "opencad.layname"
 name = "Layer Names"
-version = "0.5.0"
+version = "0.5.1"
 description = "Layer maps (LMD import/export), bulk layer rename (prefix, suffix, string) and layer filters (quick create, CSV export/import) and a legend creator."
 author = "Macchecaspita"
 license = "GPL-3.0-only"
